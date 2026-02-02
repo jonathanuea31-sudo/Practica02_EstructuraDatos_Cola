@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Practica02_Cola_AsignacionAsientos/1.0.0": {
+        "runtime": {
+          "Practica02_Cola_AsignacionAsientos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Practica02_Cola_AsignacionAsientos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
